@@ -8,7 +8,7 @@ This repository only holds the installers. You don't need to clone anything.
 
 ## Download
 
-**Current release: Ahu Studio 1.8.1 for Apple Silicon.** [Download the DMG](https://github.com/Pouya-Mansournia/Ahu-Releases/releases/download/v1.8.1/Ahu-1.8.1-arm64.dmg) or [view the release notes and checksum](https://github.com/Pouya-Mansournia/Ahu-Releases/releases/tag/v1.8.1). Already installed? Use **Ahu › Check for Updates…**.
+**Current release: Ahu Studio 1.8.2 for Apple Silicon.** [Download the DMG](https://github.com/Pouya-Mansournia/Ahu-Releases/releases/download/v1.8.2/Ahu-1.8.2-arm64.dmg) or [view the release notes and checksum](https://github.com/Pouya-Mansournia/Ahu-Releases/releases/tag/v1.8.2). Already installed? Use **Ahu › Check for Updates…**.
 
 1. Open the DMG and drag **Ahu** into **Applications**.
 2. Open Ahu. The first launch takes about 10 seconds while it sets itself up.
